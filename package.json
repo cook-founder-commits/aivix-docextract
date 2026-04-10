@@ -1,0 +1,12 @@
+{
+  "name": "aivix-docextract",
+  "version": "1.0.0",
+  "description": "AI-powered document data extraction demo — Aivix Studios portfolio piece",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "author": "Aivix Studios",
+  "license": "MIT"
+}
